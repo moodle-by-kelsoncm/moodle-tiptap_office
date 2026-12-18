@@ -15,6 +15,8 @@ All notable changes to `tiptap_office` are documented here. The format follows
 
 - PHPUnit tests of `plugininfo` and Behat scenarios for the Import from Word button (shown with
   `tiptap/office:use`, hidden without it or when the plugin is disabled).
+- Documentation in English and Brazilian Portuguese, published at
+  <https://moodle-by-kelsoncm.github.io/moodle-tiptap_office/>.
 
 ## 2.1.0 - 2026-11-24
 
