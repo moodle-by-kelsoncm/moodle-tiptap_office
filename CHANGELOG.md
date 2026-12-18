@@ -9,6 +9,12 @@ All notable changes to `tiptap_office` are documented here. The format follows
 
 - mammoth updated from 1.13.0 to 1.13.1 (clearer error for documents without a root element; HTML escaping
   in its Markdown writer, which this plugin does not use).
+- The URL of mammoth is built from the folder where the plugin is installed, instead of a fixed path.
+
+### Added
+
+- PHPUnit tests of `plugininfo` and Behat scenarios for the Import from Word button (shown with
+  `tiptap/office:use`, hidden without it or when the plugin is disabled).
 
 ## 2.1.0 - 2026-11-24
 
