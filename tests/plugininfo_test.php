@@ -47,8 +47,8 @@ final class plugininfo_test extends \advanced_testcase {
         $this->assertFileExists($file);
         $expected = $CFG->wwwroot . substr($file, strlen($CFG->dirroot));
         $this->assertSame($expected, $config['mammothUrl']);
-        $this->assertStringEndsWith('/lib/editor/tiptap/plugins/office/thirdparty/mammoth/mammoth.browser.min.js',
-            $config['mammothUrl']);
+        $suffix = '/lib/editor/tiptap/plugins/office/thirdparty/mammoth/mammoth.browser.min.js';
+        $this->assertStringEndsWith($suffix, $config['mammothUrl']);
     }
 
     /**
