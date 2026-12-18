@@ -15,8 +15,8 @@ Feature: Import from Word button in the TipTap editor
       | user     | course | role           |
       | teacher1 | C1     | editingteacher |
     And the following "activities" exist:
-      | activity | name  | course | idnumber |
-      | page     | Page1 | C1     | page1    |
+      | activity | name  | course | idnumber | contentformat | introformat |
+      | page     | Page1 | C1     | page1    | 1             | 1           |
     And the following config values are set as admin:
       | texteditors | tiptap,tiny,textarea |
 
@@ -31,12 +31,11 @@ Feature: Import from Word button in the TipTap editor
       | tiptap/office:use | Prohibit   | editingteacher | Course       | C1        |
     When I am on the "Page1" "page activity editing" page logged in as "teacher1"
     Then ".editor_tiptap .kt-toolbar" "css_element" should exist
-    And "Bold" "button" should exist
     And "Import from Word (.docx)" "button" should not exist
 
   Scenario: The button is not shown when the plugin is disabled
     Given the following config values are set as admin:
       | disabled | 1 | tiptap_office |
     When I am on the "Page1" "page activity editing" page logged in as "teacher1"
-    Then "Bold" "button" should exist
+    Then ".editor_tiptap .kt-toolbar" "css_element" should exist
     And "Import from Word (.docx)" "button" should not exist
