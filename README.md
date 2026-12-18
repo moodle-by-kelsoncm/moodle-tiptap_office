@@ -40,7 +40,7 @@ browser.
 
 ## Third-party library
 
-`thirdparty/mammoth/mammoth.browser.min.js`: mammoth 1.13.0, BSD-2-Clause (see `thirdpartylibs.xml`).
+`thirdparty/mammoth/mammoth.browser.min.js`: mammoth 1.13.1, BSD-2-Clause (see `thirdpartylibs.xml`).
 
 ## License
 
