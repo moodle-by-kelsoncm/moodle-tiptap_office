@@ -3,6 +3,13 @@
 All notable changes to `tiptap_office` are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [SemVer](https://semver.org/).
 
+## 2.2.0 - 2026-12-18
+
+### Changed
+
+- mammoth updated from 1.13.0 to 1.13.1 (clearer error for documents without a root element; HTML escaping
+  in its Markdown writer, which this plugin does not use).
+
 ## 2.1.0 - 2026-11-24
 
 ### Changed

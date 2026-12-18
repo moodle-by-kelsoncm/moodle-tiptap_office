@@ -25,9 +25,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'tiptap_office';
-$plugin->version   = 2026112400;
+$plugin->version   = 2026121800;
 $plugin->requires  = 2024100700;
 $plugin->supported = [405, 503];
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '2.1.0';
+$plugin->release   = '2.2.0';
 $plugin->dependencies = ['editor_tiptap' => 2026112300];
