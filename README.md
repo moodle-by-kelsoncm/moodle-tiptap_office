@@ -5,6 +5,8 @@ Plugin for the Moodle [TipTap editor](https://github.com/moodle-by-kelsoncm/mood
 browser by [mammoth](https://github.com/mwilliamson/mammoth.js) and inserted at the cursor. The file is
 never uploaded to the server.
 
+Documentation: <https://moodle-by-kelsoncm.github.io/moodle-tiptap_office/> (English and Brazilian Portuguese).
+
 ## Requirements
 
 - Moodle 4.5 LTS or 5.3 LTS.
