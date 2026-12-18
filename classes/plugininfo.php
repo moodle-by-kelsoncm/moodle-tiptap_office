@@ -35,9 +35,11 @@ class plugininfo extends \editor_tiptap\plugin {
      * @return array
      */
     public static function get_config_for_context(context $context, array $options, ?\stdClass $fpoptions): array {
+        global $CFG;
+        // Path of the plugin under the web root, so the URL follows wherever the plugin is installed.
+        $path = substr(\core_component::get_component_directory('tiptap_office'), strlen($CFG->dirroot));
         return [
-            'mammothUrl' => (new \moodle_url('/lib/editor/tiptap/plugins/office/thirdparty/mammoth/mammoth.browser.min.js'))
-                ->out(false),
+            'mammothUrl' => (new \moodle_url($path . '/thirdparty/mammoth/mammoth.browser.min.js'))->out(false),
         ];
     }
 
